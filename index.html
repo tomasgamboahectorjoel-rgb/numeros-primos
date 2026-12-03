@@ -11,16 +11,18 @@
     
 </h1>
 <script>
-    document.write("<h3>Numero 1: 1 <h3>");
-    document.write("<h3>Numero 2: 2 <h3>");
-    document.write("<h3>Numero 3: 3 <h3>");
-    document.write("<h3>Numero 4: 5 <h3>");
-    document.write("<h3>Numero 5: 7 <h3>");
-    document.write("<h3>Numero 6: 11 <h3>");
-    document.write("<h3>Numero 7: 13 <h3>");
-    document.write("<h3>Numero 8: 17 <h3>");
-    document.write("<h3>Numero 9: 19 <h3>");
-    document.write("<h3>Numero 10: 23 <h3>");
+    let n = 0;
+    let i = 0;
+    let m = 0;
+    while(i < 10){
+        n = n + 1;
+        m = n;
+        if(n % m == 0 && n % 1 == 0){
+            i++;
+            document.write("<h3>Numero" + i + "= " + n +" <h3>");
+        }	
+        
+    }
 </script>
     
 </body>
