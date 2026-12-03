@@ -14,13 +14,23 @@
     let n = 0;
     let i = 0;
     let m = 0;
+    let count = 0;
     while(i < 10){
+        count = 0;
         n = n + 1;
         m = n;
-        if(n % m == 0 && n % 1 == 0){
+        while(m > 0){
+            
+            if(n % m == 0 && n != 1){
+                
+                count++;
+            }
+            m--;
+        }
+        if(count == 2){
             i++;
-            document.write("<h3>Numero" + i + "= " + n +" <h3>");
-        }	
+            document.write("<h3>Numero " + i + "= " + n +" <h3>");
+        }
         
     }
 </script>
